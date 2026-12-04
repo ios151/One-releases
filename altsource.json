@@ -23,6 +23,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.7.2",
+          "buildVersion": "23",
+          "date": "2026-12-04T17:49:08Z",
+          "localizedDescription": "• 修复：同一条公告不再每次打开都弹；「有新版本」的提示也只在真有新版时才出现\n• 修复：个别 ASS 外挂字幕加载时会让 App 闪退\n• 修复：个别域名的证书出问题时，不再误报「检测到抓包」，会自动换别的域名重试\n• 改进：服务器临时抽风时更稳，重连失败不再让原本能用的页面跟着失效，也不会反复重试一直卡着\n• 改进：登录账号的令牌、手机号等敏感信息不再以明文留在本机缓存里\n• 新增：游客账号过期（提示「Expired token」）时，自动换一个新账号并重试，换好后弹一句「当前账号已自动更新」",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
+          "size": 1705590,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.7.1",
           "buildVersion": "22",
           "date": "2026-11-04T16:15:28Z",
