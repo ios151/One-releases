@@ -23,6 +23,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.1",
+          "buildVersion": "25",
+          "date": "2026-12-10T03:11:36Z",
+          "localizedDescription": "• 改进：去掉直播入口",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa",
+          "size": 1736669,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "24",
           "date": "2026-12-07T21:33:52Z",
